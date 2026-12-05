@@ -423,3 +423,13 @@ pre {
     --bs-pagination-disabled-color: #ccc;
     --bs-pagination-disabled-border-color: #333;
 }
+
+.note {
+    --note-bar-inset: 5px;
+    --note-bar-width: 8px;
+    --note-bar-gap: 8px;
+}
+
+.note::before {
+    clip-path: polygon(0 0, 55% 3%, 100% 100%, 45% 96%);
+}
