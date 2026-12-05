@@ -131,7 +131,7 @@
 
 /* Themes can set --note-bar-inset, -width, -gap, -radius and -color */
 .note {
-  --note-bar-size: var(--note-bar-width, calc(var(--bs-border-width) * 6));
+  --note-bar-size: var(--note-bar-width, 6px);
   --note-text-gap: var(--note-bar-gap, calc(1rem - var(--bs-border-width)));
 
   position: relative;
