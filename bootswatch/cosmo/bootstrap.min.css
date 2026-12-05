@@ -234,3 +234,10 @@ body {
     --bs-pagination-active-bg: #2780e3;
     --bs-pagination-active-border-color: #2780e3;
 }
+
+.note {
+    --note-bar-inset: 0.5rem;
+    --note-bar-width: 0.25rem;
+    --note-bar-radius: 0;
+    --note-bar-gap: 0.5rem;
+}
