@@ -218,6 +218,10 @@ body {
     background-color: var(--bs-theme-base, var(--bs-secondary-base));
 }
 
+.note::after {
+    inset-inline: 6px auto;
+}
+
 .alert[class*="theme-"] {
     --bs-theme-bg-subtle: transparent;
     --bs-theme-fg: #fff;

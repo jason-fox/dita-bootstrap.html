@@ -321,6 +321,13 @@ thead th {
     color: var(--bs-primary-base);
 }
 
+.note {
+    --note-bar-inset: 0.5rem;
+    --note-bar-width: 0.25rem;
+    --note-bar-radius: var(--bs-radius-2);
+    --note-bar-gap: 0.5rem;
+}
+
 :is(.alert, .card, .card-header, .card-body, .card-footer)[class*="theme-"] :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
     color: inherit;
 }
