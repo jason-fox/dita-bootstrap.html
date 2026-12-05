@@ -490,9 +490,12 @@ h6 {
 }
 
 .note {
-    /* Width only, not the `border-left` shorthand — that would reset
-       border-left-color back to currentColor and fight the rule below. */
-    border-left-width: 6px !important;
+    --note-bar-content: none;
+    --note-bar-gap: 1.125rem;
+
+    /* Width only, not the `border-inline-start` shorthand — that would reset
+       the border colour back to currentColor and fight the rule below. */
+    border-inline-start-width: 6px !important;
 }
 
 /* v6's native .theme-* classes (and our own for accent/inverse) already expose

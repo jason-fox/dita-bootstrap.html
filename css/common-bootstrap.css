@@ -116,24 +116,35 @@
   color: color-mix(in oklch, var(--bs-fg-body) 35%, transparent);
 }
 
+/* Themes can set --note-bar-inset, -width, -gap, -radius and -color */
 .note {
-  border-left: calc(var(--bs-border-width) * 6) solid;
+  --note-bar-size: var(--note-bar-width, calc(var(--bs-border-width) * 6));
+  --note-text-gap: var(--note-bar-gap, calc(1rem - var(--bs-border-width)));
+
+  position: relative;
+  padding-inline-start: calc(var(--note-bar-inset, 0px) + var(--note-bar-size) + var(--note-text-gap));
+  overflow: hidden;
 }
 
-[dir='rtl'] .note {
-  border-right: calc(var(--bs-border-width) * 6) solid;
-  border-left: 0;
+.note::before {
+  position: absolute;
+  inset-block: var(--note-bar-inset, 0);
+  inset-inline-start: var(--note-bar-inset, 0);
+  width: var(--note-bar-size);
+  content: var(--note-bar-content, '');
+  background-color: var(--note-bar-color, currentcolor);
+  border-radius: var(--note-bar-radius, 0);
 }
 
-.note[class*='theme-'] {
+.note[class*='theme-']::before {
   --note-bar-light: color-mix(in srgb, #000 60%, var(--bs-theme-base));
   --note-bar-dark: color-mix(in srgb, #fff 40%, var(--bs-theme-base));
 
-  border-inline-start-color: light-dark(var(--note-bar-light), var(--note-bar-dark));
+  background-color: var(--note-bar-color, light-dark(var(--note-bar-light), var(--note-bar-dark)));
 }
 
-.note.theme-contrast {
-  border-inline-start-color: color-mix(in srgb, #000 40%, var(--bs-theme-bg));
+.note.theme-contrast::before {
+  background-color: var(--note-bar-color, color-mix(in srgb, #000 40%, var(--bs-theme-bg)));
 }
 
 .navbar .menu {
