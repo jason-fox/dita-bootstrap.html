@@ -295,3 +295,7 @@ h6, .h6 {
     --bs-pagination-active-bg: #2fa4e7;
     --bs-pagination-active-border-color: #2fa4e7;
 }
+
+:is(.alert, .card, .card-header, .card-body, .card-footer)[class*="theme-"] :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
+    color: inherit;
+}

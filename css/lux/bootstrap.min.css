@@ -317,3 +317,7 @@ th {
     --bs-pagination-active-border-color: #1a1a1a;
     --bs-pagination-disabled-border-color: transparent;
 }
+
+:is(.alert, .card, .card-header, .card-body, .card-footer)[class*="theme-"] :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
+    color: inherit;
+}
