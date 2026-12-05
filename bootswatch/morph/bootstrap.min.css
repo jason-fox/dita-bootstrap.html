@@ -442,3 +442,7 @@ h6, .h6 {
     --bs-list-group-border-width: 0;
     --bs-pagination-border-width: 0;
 }
+
+:is(.alert, .card, .card-header, .card-body, .card-footer)[class*="theme-"] :is(h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6) {
+    color: inherit;
+}
