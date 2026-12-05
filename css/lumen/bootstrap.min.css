@@ -164,7 +164,7 @@
 }
 
 .btn-solid[class*="theme-"]{
-    border-color: var(--bs-theme-border)
+    border-color: color-mix(in srgb, black 10%, var(--bs-theme-bg))
 }
 
 .btn-text[class*="theme-"]{
